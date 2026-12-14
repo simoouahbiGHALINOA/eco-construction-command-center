@@ -461,9 +461,14 @@ NEXT to: Ghali and Noa
 
 <!-- Account verification: simoouahbiGHALINOA -->
 
+<!-- ECO-SYS PROFILE START -->
+## 🏗️ Construction Command Center
 
+**About 🔨:** ECO-SYS Construction project focused on operational command-center 🎛️ work, maintained in a dedicated repository.
 
+📊 **Website:** [https://simoouahbighalinoa.github.io/eco-construction-command-center/](https://simoouahbighalinoa.github.io/eco-construction-command-center/)
 
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥭
 
-
-
+🦒 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
